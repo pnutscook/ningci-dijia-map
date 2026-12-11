@@ -1,0 +1,112 @@
+{
+  "config": {
+    "wide_screen_mode": true,
+    "enable_forward": true
+  },
+  "header": {
+    "template": "blue",
+    "title": {
+      "tag": "plain_text",
+      "content": "定级地价 · 宁波市镇海区九龙湖大道北段2977号"
+    }
+  },
+  "elements": [
+    {
+      "tag": "img",
+      "img_key": "<上传图片后返回的 img_key>",
+      "alt": {
+        "tag": "plain_text",
+        "content": "定级面与点位"
+      },
+      "mode": "crop_center",
+      "preview": true
+    },
+    {
+      "tag": "div",
+      "fields": [
+        {
+          "is_short": true,
+          "text": {
+            "tag": "lark_md",
+            "content": "**土地级别**\n6 级（六级地段·九龙湖）"
+          }
+        },
+        {
+          "is_short": true,
+          "text": {
+            "tag": "lark_md",
+            "content": "**距等级边界**\n约 244 m"
+          }
+        },
+        {
+          "is_short": true,
+          "text": {
+            "tag": "lark_md",
+            "content": "**工业用地（地面）**\n713 元/㎡"
+          }
+        },
+        {
+          "is_short": true,
+          "text": {
+            "tag": "lark_md",
+            "content": "**仓储用地（地面）**\n876 元/㎡"
+          }
+        },
+        {
+          "is_short": true,
+          "text": {
+            "tag": "lark_md",
+            "content": "**批发零售（楼面）**\n1,240 元/㎡"
+          }
+        },
+        {
+          "is_short": true,
+          "text": {
+            "tag": "lark_md",
+            "content": "**住宅（楼面）**\n1,282 元/㎡"
+          }
+        }
+      ]
+    },
+    {
+      "tag": "hr"
+    },
+    {
+      "tag": "note",
+      "elements": [
+        {
+          "tag": "plain_text",
+          "content": "基准日 2015-12-01 · 数据 GCJ-02 · 边界为定级图数字化成果，宗地正式定级须对照官方定级图"
+        }
+      ]
+    },
+    {
+      "tag": "action",
+      "actions": [
+        {
+          "tag": "button",
+          "text": {
+            "tag": "plain_text",
+            "content": "打开定级地图"
+          },
+          "type": "primary",
+          "multi_url": {
+            "url": "https://applink.feishu.cn/client/web_app/open?appId=<cli_xxx>&mode=sidebar&lk_target_url=https%3A%2F%2Fpnutscook.github.io%2Fningci-dijia-map%2F%3Flng%3D121.549805%26lat%3D30.034610%26zoom%3D16",
+            "android_url": "",
+            "ios_url": "",
+            "pc_url": ""
+          }
+        },
+        {
+          "tag": "button",
+          "text": {
+            "tag": "plain_text",
+            "content": "高德导航"
+          },
+          "type": "default",
+          "url": "https://uri.amap.com/marker?position=121.549805,30.034610&name=估价对象"
+        }
+      ]
+    }
+  ]
+}
